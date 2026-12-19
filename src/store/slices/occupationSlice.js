@@ -4,7 +4,7 @@ import {
   createOccupation as createOccupationApi,
   updateOccupation as updateOccupationApi,
   deleteOccupation as deleteOccupationApi,
-} from "../../api/occupationApi111";
+} from "../../api/occupationApi";
 
 const { reducer, actions } = createCrudSlice({
   name: "OccupationMaster",
