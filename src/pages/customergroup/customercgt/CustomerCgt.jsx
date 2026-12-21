@@ -71,7 +71,7 @@ const CustomerCgt = () => {
     // INITIAL DATA
     // =====================================================
 
-    const { items: records, remove, save } = useSwaggerEntity("memberCgt");
+    const { items: records, remove, save } = useSwaggerEntity("memberCgtGrts");
 
 
 
@@ -207,7 +207,7 @@ const CustomerCgt = () => {
             const branchMatch =
                 !appliedFilters.branch ||
                 String(record.branchId ?? "") ===
-                    String(appliedFilters.branch) ||
+                String(appliedFilters.branch) ||
                 String(record.branch || "")
                     .toLowerCase()
                     .includes(
@@ -257,20 +257,20 @@ const CustomerCgt = () => {
             const cgtDateMatch =
                 !appliedFilters.cgtDate ||
                 record.cgtDate ===
-                    appliedFilters.cgtDate;
+                appliedFilters.cgtDate;
 
 
             const grtDateMatch =
                 !appliedFilters.grtDate ||
                 record.grtDate ===
-                    appliedFilters.grtDate;
+                appliedFilters.grtDate;
 
 
             const statusMatch =
                 !appliedFilters.status ||
                 appliedFilters.status === "All" ||
                 record.status ===
-                    appliedFilters.status;
+                appliedFilters.status;
 
 
             return (

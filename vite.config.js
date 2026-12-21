@@ -6,8 +6,8 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://api.blissful-villani.103-191-208-88.plesk.page",
-        //target: "https://localhost:7023",//nothing
+        //target: "https://api.blissful-villani.103-191-208-88.plesk.page",
+        target: "https://localhost:7023", //nothing
         changeOrigin: true,
         secure: false,
       },
